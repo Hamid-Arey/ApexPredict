@@ -1,0 +1,1321 @@
+season,round,race_name,date,circuit_id,driver_id,driver_name,constructor_id,constructor_name,grid,position,points,status
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,hamilton,Lewis Hamilton,mercedes,Mercedes,3,2,18,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,russell,George Russell,mercedes,Mercedes,5,3,15,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,leclerc,Charles Leclerc,ferrari,Ferrari,7,4,12,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,piastri,Oscar Piastri,mclaren,McLaren,2,5,10,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,norris,Lando Norris,mclaren,McLaren,4,6,8,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,alonso,Fernando Alonso,aston_martin,Aston Martin,6,7,6,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,ocon,Esteban Ocon,alpine,Alpine,16,8,4,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,gasly,Pierre Gasly,alpine,Alpine,9,9,2,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,hulkenberg,Nico Hülkenberg,haas,Haas,10,10,1,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,stroll,Lance Stroll,aston_martin,Aston Martin,14,11,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,albon,Alex Albon,williams,Williams,20,12,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,tsunoda,Yuki Tsunoda,rb,RB,15,13,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,bottas,Valtteri Bottas,sauber,Kick Sauber,13,14,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,zhou,Zhou Guanyu,sauber,Kick Sauber,19,15,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,sainz,Carlos Sainz,ferrari,Ferrari,11,16,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,magnussen,Kevin Magnussen,haas,Haas,17,17,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,ricciardo,Daniel Ricciardo,rb,RB,12,18,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,sargeant,Logan Sargeant,williams,Williams,18,19,0,Finished
+2022,1,Bahrain Grand Prix,2022-03-03,bahrain,perez,Sergio Pérez,red_bull,Red Bull Racing,8,20,0,Retired
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,russell,George Russell,mercedes,Mercedes,3,2,18,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,sainz,Carlos Sainz,ferrari,Ferrari,4,3,15,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,perez,Sergio Pérez,red_bull,Red Bull Racing,6,4,12,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,tsunoda,Yuki Tsunoda,rb,RB,5,5,10,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,alonso,Fernando Alonso,aston_martin,Aston Martin,12,6,8,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,piastri,Oscar Piastri,mclaren,McLaren,14,7,6,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,gasly,Pierre Gasly,alpine,Alpine,8,8,4,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,norris,Lando Norris,mclaren,McLaren,9,9,2,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,bottas,Valtteri Bottas,sauber,Kick Sauber,10,10,1,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,stroll,Lance Stroll,aston_martin,Aston Martin,11,11,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,ricciardo,Daniel Ricciardo,rb,RB,18,12,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,hulkenberg,Nico Hülkenberg,haas,Haas,13,13,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,magnussen,Kevin Magnussen,haas,Haas,15,14,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,zhou,Zhou Guanyu,sauber,Kick Sauber,19,15,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,albon,Alex Albon,williams,Williams,17,16,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,sargeant,Logan Sargeant,williams,Williams,20,17,0,Finished
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,hamilton,Lewis Hamilton,mercedes,Mercedes,2,18,0,Retired
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,leclerc,Charles Leclerc,ferrari,Ferrari,7,19,0,Retired
+2022,2,Saudi Arabian Grand Prix,2022-03-15,jeddah,ocon,Esteban Ocon,alpine,Alpine,16,20,0,Retired
+2022,3,Australian Grand Prix,2022-03-27,albert_park,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,alonso,Fernando Alonso,aston_martin,Aston Martin,6,2,18,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,piastri,Oscar Piastri,mclaren,McLaren,4,3,15,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,leclerc,Charles Leclerc,ferrari,Ferrari,10,4,12,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,perez,Sergio Pérez,red_bull,Red Bull Racing,8,5,10,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,norris,Lando Norris,mclaren,McLaren,3,6,8,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,sainz,Carlos Sainz,ferrari,Ferrari,7,7,6,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,stroll,Lance Stroll,aston_martin,Aston Martin,11,8,4,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,hamilton,Lewis Hamilton,mercedes,Mercedes,5,9,2,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,gasly,Pierre Gasly,alpine,Alpine,13,10,1,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,hulkenberg,Nico Hülkenberg,haas,Haas,16,11,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,tsunoda,Yuki Tsunoda,rb,RB,19,12,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,ricciardo,Daniel Ricciardo,rb,RB,15,13,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,sargeant,Logan Sargeant,williams,Williams,9,14,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,zhou,Zhou Guanyu,sauber,Kick Sauber,14,15,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,ocon,Esteban Ocon,alpine,Alpine,17,16,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,magnussen,Kevin Magnussen,haas,Haas,18,17,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,bottas,Valtteri Bottas,sauber,Kick Sauber,12,18,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,albon,Alex Albon,williams,Williams,20,19,0,Finished
+2022,3,Australian Grand Prix,2022-03-27,albert_park,russell,George Russell,mercedes,Mercedes,2,20,0,Retired
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,russell,George Russell,mercedes,Mercedes,6,1,25,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,tsunoda,Yuki Tsunoda,rb,RB,2,3,15,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,sainz,Carlos Sainz,ferrari,Ferrari,5,4,12,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,zhou,Zhou Guanyu,sauber,Kick Sauber,4,5,10,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,leclerc,Charles Leclerc,ferrari,Ferrari,3,6,8,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,perez,Sergio Pérez,red_bull,Red Bull Racing,7,7,6,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,alonso,Fernando Alonso,aston_martin,Aston Martin,9,8,4,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,hamilton,Lewis Hamilton,mercedes,Mercedes,10,9,2,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,norris,Lando Norris,mclaren,McLaren,13,10,1,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,albon,Alex Albon,williams,Williams,14,11,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,ocon,Esteban Ocon,alpine,Alpine,12,12,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,piastri,Oscar Piastri,mclaren,McLaren,8,13,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,bottas,Valtteri Bottas,sauber,Kick Sauber,17,14,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,sargeant,Logan Sargeant,williams,Williams,20,15,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,hulkenberg,Nico Hülkenberg,haas,Haas,11,16,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,ricciardo,Daniel Ricciardo,rb,RB,15,17,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,stroll,Lance Stroll,aston_martin,Aston Martin,19,18,0,Finished
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,magnussen,Kevin Magnussen,haas,Haas,16,19,0,Retired
+2022,4,Japanese Grand Prix,2022-04-08,suzuka,gasly,Pierre Gasly,alpine,Alpine,18,20,0,Retired
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,russell,George Russell,mercedes,Mercedes,2,2,18,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,norris,Lando Norris,mclaren,McLaren,3,3,15,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,sainz,Carlos Sainz,ferrari,Ferrari,4,4,12,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,leclerc,Charles Leclerc,ferrari,Ferrari,5,5,10,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,hamilton,Lewis Hamilton,mercedes,Mercedes,6,6,8,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,tsunoda,Yuki Tsunoda,rb,RB,7,7,6,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,magnussen,Kevin Magnussen,haas,Haas,11,8,4,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,gasly,Pierre Gasly,alpine,Alpine,10,9,2,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,albon,Alex Albon,williams,Williams,9,10,1,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,piastri,Oscar Piastri,mclaren,McLaren,14,11,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,sargeant,Logan Sargeant,williams,Williams,18,12,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,perez,Sergio Pérez,red_bull,Red Bull Racing,15,13,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,zhou,Zhou Guanyu,sauber,Kick Sauber,12,14,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,hulkenberg,Nico Hülkenberg,haas,Haas,13,15,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,bottas,Valtteri Bottas,sauber,Kick Sauber,16,16,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,ocon,Esteban Ocon,alpine,Alpine,17,17,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,ricciardo,Daniel Ricciardo,rb,RB,19,18,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,stroll,Lance Stroll,aston_martin,Aston Martin,20,19,0,Finished
+2022,5,Chinese Grand Prix,2022-04-20,shanghai,alonso,Fernando Alonso,aston_martin,Aston Martin,8,20,0,Retired
+2022,6,Miami Grand Prix,2022-05-02,miami,russell,George Russell,mercedes,Mercedes,2,1,25,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,2,18,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,hamilton,Lewis Hamilton,mercedes,Mercedes,1,3,15,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,piastri,Oscar Piastri,mclaren,McLaren,4,4,12,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,perez,Sergio Pérez,red_bull,Red Bull Racing,5,5,10,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,sainz,Carlos Sainz,ferrari,Ferrari,6,6,8,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,leclerc,Charles Leclerc,ferrari,Ferrari,8,7,6,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,alonso,Fernando Alonso,aston_martin,Aston Martin,11,8,4,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,norris,Lando Norris,mclaren,McLaren,10,9,2,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,bottas,Valtteri Bottas,sauber,Kick Sauber,19,10,1,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,ricciardo,Daniel Ricciardo,rb,RB,16,11,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,magnussen,Kevin Magnussen,haas,Haas,7,12,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,albon,Alex Albon,williams,Williams,9,13,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,gasly,Pierre Gasly,alpine,Alpine,12,14,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,sargeant,Logan Sargeant,williams,Williams,13,15,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,ocon,Esteban Ocon,alpine,Alpine,17,16,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,tsunoda,Yuki Tsunoda,rb,RB,14,17,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,zhou,Zhou Guanyu,sauber,Kick Sauber,15,18,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,stroll,Lance Stroll,aston_martin,Aston Martin,20,19,0,Finished
+2022,6,Miami Grand Prix,2022-05-02,miami,hulkenberg,Nico Hülkenberg,haas,Haas,18,20,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,leclerc,Charles Leclerc,ferrari,Ferrari,1,2,18,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,russell,George Russell,mercedes,Mercedes,3,3,15,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,piastri,Oscar Piastri,mclaren,McLaren,4,4,12,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,hamilton,Lewis Hamilton,mercedes,Mercedes,5,5,10,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,sainz,Carlos Sainz,ferrari,Ferrari,9,6,8,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,albon,Alex Albon,williams,Williams,12,7,6,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,norris,Lando Norris,mclaren,McLaren,11,8,4,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,magnussen,Kevin Magnussen,haas,Haas,14,9,2,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,perez,Sergio Pérez,red_bull,Red Bull Racing,6,10,1,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,ocon,Esteban Ocon,alpine,Alpine,7,11,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,bottas,Valtteri Bottas,sauber,Kick Sauber,10,12,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,hulkenberg,Nico Hülkenberg,haas,Haas,19,13,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,tsunoda,Yuki Tsunoda,rb,RB,16,14,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,sargeant,Logan Sargeant,williams,Williams,20,15,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,gasly,Pierre Gasly,alpine,Alpine,13,16,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,ricciardo,Daniel Ricciardo,rb,RB,18,17,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,zhou,Zhou Guanyu,sauber,Kick Sauber,15,18,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,stroll,Lance Stroll,aston_martin,Aston Martin,17,19,0,Finished
+2022,7,Emilia Romagna Grand Prix,2022-05-14,imola,alonso,Fernando Alonso,aston_martin,Aston Martin,8,20,0,Retired
+2022,8,Monaco Grand Prix,2022-05-26,monaco,hamilton,Lewis Hamilton,mercedes,Mercedes,3,1,25,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,russell,George Russell,mercedes,Mercedes,1,2,18,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,5,3,15,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,perez,Sergio Pérez,red_bull,Red Bull Racing,4,4,12,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,leclerc,Charles Leclerc,ferrari,Ferrari,2,5,10,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,piastri,Oscar Piastri,mclaren,McLaren,8,6,8,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,ricciardo,Daniel Ricciardo,rb,RB,6,7,6,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,norris,Lando Norris,mclaren,McLaren,7,8,4,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,sainz,Carlos Sainz,ferrari,Ferrari,9,9,2,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,gasly,Pierre Gasly,alpine,Alpine,14,10,1,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,albon,Alex Albon,williams,Williams,11,11,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,zhou,Zhou Guanyu,sauber,Kick Sauber,12,12,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,tsunoda,Yuki Tsunoda,rb,RB,16,13,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,ocon,Esteban Ocon,alpine,Alpine,15,14,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,magnussen,Kevin Magnussen,haas,Haas,17,15,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,alonso,Fernando Alonso,aston_martin,Aston Martin,13,16,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,bottas,Valtteri Bottas,sauber,Kick Sauber,10,17,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,hulkenberg,Nico Hülkenberg,haas,Haas,20,18,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,stroll,Lance Stroll,aston_martin,Aston Martin,19,19,0,Finished
+2022,8,Monaco Grand Prix,2022-05-26,monaco,sargeant,Logan Sargeant,williams,Williams,18,20,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,hamilton,Lewis Hamilton,mercedes,Mercedes,2,2,18,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,albon,Alex Albon,williams,Williams,5,3,15,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,norris,Lando Norris,mclaren,McLaren,4,4,12,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,sainz,Carlos Sainz,ferrari,Ferrari,11,5,10,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,hulkenberg,Nico Hülkenberg,haas,Haas,12,6,8,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,piastri,Oscar Piastri,mclaren,McLaren,8,7,6,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,bottas,Valtteri Bottas,sauber,Kick Sauber,10,8,4,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,russell,George Russell,mercedes,Mercedes,9,9,2,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,perez,Sergio Pérez,red_bull,Red Bull Racing,7,10,1,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,zhou,Zhou Guanyu,sauber,Kick Sauber,13,11,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,ocon,Esteban Ocon,alpine,Alpine,6,12,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,stroll,Lance Stroll,aston_martin,Aston Martin,14,13,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,magnussen,Kevin Magnussen,haas,Haas,19,14,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,alonso,Fernando Alonso,aston_martin,Aston Martin,15,15,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,tsunoda,Yuki Tsunoda,rb,RB,16,16,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,gasly,Pierre Gasly,alpine,Alpine,18,17,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,sargeant,Logan Sargeant,williams,Williams,17,18,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,ricciardo,Daniel Ricciardo,rb,RB,20,19,0,Finished
+2022,9,Canadian Grand Prix,2022-06-07,villeneuve,leclerc,Charles Leclerc,ferrari,Ferrari,3,20,0,Retired
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,leclerc,Charles Leclerc,ferrari,Ferrari,1,2,18,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,sainz,Carlos Sainz,ferrari,Ferrari,3,3,15,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,hamilton,Lewis Hamilton,mercedes,Mercedes,4,4,12,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,norris,Lando Norris,mclaren,McLaren,6,5,10,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,albon,Alex Albon,williams,Williams,12,6,8,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,alonso,Fernando Alonso,aston_martin,Aston Martin,7,7,6,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,perez,Sergio Pérez,red_bull,Red Bull Racing,9,8,4,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,russell,George Russell,mercedes,Mercedes,11,9,2,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,ocon,Esteban Ocon,alpine,Alpine,5,10,1,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,magnussen,Kevin Magnussen,haas,Haas,16,11,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,zhou,Zhou Guanyu,sauber,Kick Sauber,10,12,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,piastri,Oscar Piastri,mclaren,McLaren,8,13,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,ricciardo,Daniel Ricciardo,rb,RB,18,14,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,stroll,Lance Stroll,aston_martin,Aston Martin,14,15,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,gasly,Pierre Gasly,alpine,Alpine,20,16,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,bottas,Valtteri Bottas,sauber,Kick Sauber,13,17,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,tsunoda,Yuki Tsunoda,rb,RB,15,18,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,sargeant,Logan Sargeant,williams,Williams,17,19,0,Finished
+2022,10,Spanish Grand Prix,2022-06-19,catalunya,hulkenberg,Nico Hülkenberg,haas,Haas,19,20,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,leclerc,Charles Leclerc,ferrari,Ferrari,2,2,18,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,sainz,Carlos Sainz,ferrari,Ferrari,4,3,15,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,russell,George Russell,mercedes,Mercedes,5,4,12,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,hamilton,Lewis Hamilton,mercedes,Mercedes,3,5,10,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,perez,Sergio Pérez,red_bull,Red Bull Racing,6,6,8,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,magnussen,Kevin Magnussen,haas,Haas,12,7,6,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,albon,Alex Albon,williams,Williams,9,8,4,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,sargeant,Logan Sargeant,williams,Williams,10,9,2,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,alonso,Fernando Alonso,aston_martin,Aston Martin,15,10,1,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,hulkenberg,Nico Hülkenberg,haas,Haas,11,11,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,bottas,Valtteri Bottas,sauber,Kick Sauber,20,12,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,tsunoda,Yuki Tsunoda,rb,RB,13,13,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,stroll,Lance Stroll,aston_martin,Aston Martin,17,14,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,gasly,Pierre Gasly,alpine,Alpine,8,15,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,norris,Lando Norris,mclaren,McLaren,16,16,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,piastri,Oscar Piastri,mclaren,McLaren,14,17,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,zhou,Zhou Guanyu,sauber,Kick Sauber,19,18,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,ricciardo,Daniel Ricciardo,rb,RB,18,19,0,Finished
+2022,11,Austrian Grand Prix,2022-07-01,red_bull_ring,ocon,Esteban Ocon,alpine,Alpine,7,20,0,Retired
+2022,12,British Grand Prix,2022-07-13,silverstone,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,norris,Lando Norris,mclaren,McLaren,1,2,18,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,leclerc,Charles Leclerc,ferrari,Ferrari,3,3,15,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,hamilton,Lewis Hamilton,mercedes,Mercedes,5,4,12,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,sainz,Carlos Sainz,ferrari,Ferrari,4,5,10,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,russell,George Russell,mercedes,Mercedes,9,6,8,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,alonso,Fernando Alonso,aston_martin,Aston Martin,10,7,6,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,albon,Alex Albon,williams,Williams,12,8,4,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,perez,Sergio Pérez,red_bull,Red Bull Racing,6,9,2,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,ricciardo,Daniel Ricciardo,rb,RB,14,10,1,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,piastri,Oscar Piastri,mclaren,McLaren,8,11,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,sargeant,Logan Sargeant,williams,Williams,7,12,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,stroll,Lance Stroll,aston_martin,Aston Martin,11,13,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,magnussen,Kevin Magnussen,haas,Haas,15,14,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,hulkenberg,Nico Hülkenberg,haas,Haas,18,15,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,gasly,Pierre Gasly,alpine,Alpine,19,16,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,tsunoda,Yuki Tsunoda,rb,RB,16,17,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,zhou,Zhou Guanyu,sauber,Kick Sauber,20,18,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,ocon,Esteban Ocon,alpine,Alpine,13,19,0,Finished
+2022,12,British Grand Prix,2022-07-13,silverstone,bottas,Valtteri Bottas,sauber,Kick Sauber,17,20,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,hamilton,Lewis Hamilton,mercedes,Mercedes,1,1,25,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,leclerc,Charles Leclerc,ferrari,Ferrari,4,2,18,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,sainz,Carlos Sainz,ferrari,Ferrari,6,3,15,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,norris,Lando Norris,mclaren,McLaren,3,4,12,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,5,10,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,magnussen,Kevin Magnussen,haas,Haas,5,6,8,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,russell,George Russell,mercedes,Mercedes,7,7,6,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,ocon,Esteban Ocon,alpine,Alpine,8,8,4,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,hulkenberg,Nico Hülkenberg,haas,Haas,11,9,2,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,perez,Sergio Pérez,red_bull,Red Bull Racing,10,10,1,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,albon,Alex Albon,williams,Williams,14,11,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,gasly,Pierre Gasly,alpine,Alpine,13,12,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,bottas,Valtteri Bottas,sauber,Kick Sauber,9,13,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,tsunoda,Yuki Tsunoda,rb,RB,17,14,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,ricciardo,Daniel Ricciardo,rb,RB,15,15,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,zhou,Zhou Guanyu,sauber,Kick Sauber,16,16,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,piastri,Oscar Piastri,mclaren,McLaren,12,17,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,alonso,Fernando Alonso,aston_martin,Aston Martin,18,18,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,stroll,Lance Stroll,aston_martin,Aston Martin,19,19,0,Finished
+2022,13,Hungarian Grand Prix,2022-07-25,hungaroring,sargeant,Logan Sargeant,williams,Williams,20,20,0,Retired
+2022,14,Belgian Grand Prix,2022-08-06,spa,leclerc,Charles Leclerc,ferrari,Ferrari,1,1,25,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,2,18,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,hamilton,Lewis Hamilton,mercedes,Mercedes,4,3,15,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,piastri,Oscar Piastri,mclaren,McLaren,7,4,12,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,norris,Lando Norris,mclaren,McLaren,3,5,10,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,magnussen,Kevin Magnussen,haas,Haas,14,6,8,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,tsunoda,Yuki Tsunoda,rb,RB,13,7,6,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,gasly,Pierre Gasly,alpine,Alpine,9,8,4,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,alonso,Fernando Alonso,aston_martin,Aston Martin,10,9,2,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,perez,Sergio Pérez,red_bull,Red Bull Racing,11,10,1,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,sainz,Carlos Sainz,ferrari,Ferrari,6,11,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,russell,George Russell,mercedes,Mercedes,8,12,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,stroll,Lance Stroll,aston_martin,Aston Martin,5,13,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,ricciardo,Daniel Ricciardo,rb,RB,18,14,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,albon,Alex Albon,williams,Williams,15,15,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,ocon,Esteban Ocon,alpine,Alpine,16,16,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,bottas,Valtteri Bottas,sauber,Kick Sauber,12,17,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,hulkenberg,Nico Hülkenberg,haas,Haas,17,18,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,sargeant,Logan Sargeant,williams,Williams,19,19,0,Finished
+2022,14,Belgian Grand Prix,2022-08-06,spa,zhou,Zhou Guanyu,sauber,Kick Sauber,20,20,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,hamilton,Lewis Hamilton,mercedes,Mercedes,2,2,18,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,norris,Lando Norris,mclaren,McLaren,5,3,15,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,leclerc,Charles Leclerc,ferrari,Ferrari,4,4,12,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,piastri,Oscar Piastri,mclaren,McLaren,6,5,10,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,gasly,Pierre Gasly,alpine,Alpine,8,6,8,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,stroll,Lance Stroll,aston_martin,Aston Martin,10,7,6,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,russell,George Russell,mercedes,Mercedes,12,8,4,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,albon,Alex Albon,williams,Williams,14,9,2,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,ricciardo,Daniel Ricciardo,rb,RB,18,10,1,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,bottas,Valtteri Bottas,sauber,Kick Sauber,15,11,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,ocon,Esteban Ocon,alpine,Alpine,9,12,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,magnussen,Kevin Magnussen,haas,Haas,11,13,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,hulkenberg,Nico Hülkenberg,haas,Haas,16,14,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,sargeant,Logan Sargeant,williams,Williams,20,15,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,zhou,Zhou Guanyu,sauber,Kick Sauber,19,16,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,perez,Sergio Pérez,red_bull,Red Bull Racing,17,17,0,Finished
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,sainz,Carlos Sainz,ferrari,Ferrari,3,18,0,Retired
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,alonso,Fernando Alonso,aston_martin,Aston Martin,7,19,0,Retired
+2022,15,Dutch Grand Prix,2022-08-18,zandvoort,tsunoda,Yuki Tsunoda,rb,RB,13,20,0,Retired
+2022,16,Italian Grand Prix,2022-08-30,monza,sainz,Carlos Sainz,ferrari,Ferrari,3,1,25,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,piastri,Oscar Piastri,mclaren,McLaren,7,2,18,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,norris,Lando Norris,mclaren,McLaren,8,3,15,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,stroll,Lance Stroll,aston_martin,Aston Martin,4,4,12,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,russell,George Russell,mercedes,Mercedes,9,5,10,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,ocon,Esteban Ocon,alpine,Alpine,10,6,8,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,hamilton,Lewis Hamilton,mercedes,Mercedes,5,7,6,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,alonso,Fernando Alonso,aston_martin,Aston Martin,12,8,4,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,gasly,Pierre Gasly,alpine,Alpine,11,9,2,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,hulkenberg,Nico Hülkenberg,haas,Haas,6,10,1,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,albon,Alex Albon,williams,Williams,17,11,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,perez,Sergio Pérez,red_bull,Red Bull Racing,15,12,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,magnussen,Kevin Magnussen,haas,Haas,13,13,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,bottas,Valtteri Bottas,sauber,Kick Sauber,14,14,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,ricciardo,Daniel Ricciardo,rb,RB,19,15,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,tsunoda,Yuki Tsunoda,rb,RB,18,16,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,sargeant,Logan Sargeant,williams,Williams,20,17,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,zhou,Zhou Guanyu,sauber,Kick Sauber,16,18,0,Finished
+2022,16,Italian Grand Prix,2022-08-30,monza,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,19,0,Retired
+2022,16,Italian Grand Prix,2022-08-30,monza,leclerc,Charles Leclerc,ferrari,Ferrari,1,20,0,Retired
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,hamilton,Lewis Hamilton,mercedes,Mercedes,3,1,25,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,leclerc,Charles Leclerc,ferrari,Ferrari,4,2,18,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,3,15,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,albon,Alex Albon,williams,Williams,7,4,12,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,stroll,Lance Stroll,aston_martin,Aston Martin,6,5,10,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,ocon,Esteban Ocon,alpine,Alpine,9,6,8,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,hulkenberg,Nico Hülkenberg,haas,Haas,5,7,6,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,gasly,Pierre Gasly,alpine,Alpine,8,8,4,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,piastri,Oscar Piastri,mclaren,McLaren,11,9,2,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,magnussen,Kevin Magnussen,haas,Haas,12,10,1,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,perez,Sergio Pérez,red_bull,Red Bull Racing,15,11,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,ricciardo,Daniel Ricciardo,rb,RB,10,12,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,alonso,Fernando Alonso,aston_martin,Aston Martin,13,13,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,sainz,Carlos Sainz,ferrari,Ferrari,16,14,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,russell,George Russell,mercedes,Mercedes,17,15,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,bottas,Valtteri Bottas,sauber,Kick Sauber,18,16,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,zhou,Zhou Guanyu,sauber,Kick Sauber,14,17,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,tsunoda,Yuki Tsunoda,rb,RB,19,18,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,sargeant,Logan Sargeant,williams,Williams,20,19,0,Finished
+2022,17,Azerbaijan Grand Prix,2022-09-11,baku,norris,Lando Norris,mclaren,McLaren,2,20,0,Retired
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,norris,Lando Norris,mclaren,McLaren,4,1,25,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,leclerc,Charles Leclerc,ferrari,Ferrari,2,3,15,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,magnussen,Kevin Magnussen,haas,Haas,7,4,12,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,sainz,Carlos Sainz,ferrari,Ferrari,6,5,10,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,stroll,Lance Stroll,aston_martin,Aston Martin,5,6,8,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,piastri,Oscar Piastri,mclaren,McLaren,12,7,6,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,hamilton,Lewis Hamilton,mercedes,Mercedes,3,8,4,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,gasly,Pierre Gasly,alpine,Alpine,11,9,2,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,tsunoda,Yuki Tsunoda,rb,RB,9,10,1,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,ocon,Esteban Ocon,alpine,Alpine,10,11,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,hulkenberg,Nico Hülkenberg,haas,Haas,13,12,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,russell,George Russell,mercedes,Mercedes,15,13,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,albon,Alex Albon,williams,Williams,16,14,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,ricciardo,Daniel Ricciardo,rb,RB,17,15,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,zhou,Zhou Guanyu,sauber,Kick Sauber,19,16,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,bottas,Valtteri Bottas,sauber,Kick Sauber,18,17,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,sargeant,Logan Sargeant,williams,Williams,20,18,0,Finished
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,perez,Sergio Pérez,red_bull,Red Bull Racing,8,19,0,Retired
+2022,18,Singapore Grand Prix,2022-09-23,marina_bay,alonso,Fernando Alonso,aston_martin,Aston Martin,14,20,0,Retired
+2022,19,United States Grand Prix,2022-10-05,americas,hamilton,Lewis Hamilton,mercedes,Mercedes,1,1,25,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,piastri,Oscar Piastri,mclaren,McLaren,5,2,18,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,3,15,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,russell,George Russell,mercedes,Mercedes,9,4,12,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,norris,Lando Norris,mclaren,McLaren,7,5,10,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,leclerc,Charles Leclerc,ferrari,Ferrari,4,6,8,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,perez,Sergio Pérez,red_bull,Red Bull Racing,2,7,6,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,ricciardo,Daniel Ricciardo,rb,RB,13,8,4,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,gasly,Pierre Gasly,alpine,Alpine,6,9,2,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,alonso,Fernando Alonso,aston_martin,Aston Martin,8,10,1,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,sainz,Carlos Sainz,ferrari,Ferrari,10,11,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,albon,Alex Albon,williams,Williams,15,12,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,ocon,Esteban Ocon,alpine,Alpine,12,13,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,hulkenberg,Nico Hülkenberg,haas,Haas,14,14,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,magnussen,Kevin Magnussen,haas,Haas,16,15,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,zhou,Zhou Guanyu,sauber,Kick Sauber,19,16,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,bottas,Valtteri Bottas,sauber,Kick Sauber,18,17,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,sargeant,Logan Sargeant,williams,Williams,17,18,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,tsunoda,Yuki Tsunoda,rb,RB,20,19,0,Finished
+2022,19,United States Grand Prix,2022-10-05,americas,stroll,Lance Stroll,aston_martin,Aston Martin,11,20,0,Retired
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,norris,Lando Norris,mclaren,McLaren,2,1,25,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,russell,George Russell,mercedes,Mercedes,8,2,18,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,sainz,Carlos Sainz,ferrari,Ferrari,5,3,15,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,stroll,Lance Stroll,aston_martin,Aston Martin,10,4,12,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,perez,Sergio Pérez,red_bull,Red Bull Racing,9,5,10,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,6,8,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,piastri,Oscar Piastri,mclaren,McLaren,6,7,6,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,leclerc,Charles Leclerc,ferrari,Ferrari,14,8,4,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,hamilton,Lewis Hamilton,mercedes,Mercedes,3,9,2,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,hulkenberg,Nico Hülkenberg,haas,Haas,4,10,1,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,gasly,Pierre Gasly,alpine,Alpine,13,11,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,tsunoda,Yuki Tsunoda,rb,RB,7,12,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,ocon,Esteban Ocon,alpine,Alpine,11,13,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,ricciardo,Daniel Ricciardo,rb,RB,12,14,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,magnussen,Kevin Magnussen,haas,Haas,19,15,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,bottas,Valtteri Bottas,sauber,Kick Sauber,18,16,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,sargeant,Logan Sargeant,williams,Williams,20,17,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,zhou,Zhou Guanyu,sauber,Kick Sauber,15,18,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,albon,Alex Albon,williams,Williams,17,19,0,Finished
+2022,20,Mexico City Grand Prix,2022-10-17,rodriguez,alonso,Fernando Alonso,aston_martin,Aston Martin,16,20,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,norris,Lando Norris,mclaren,McLaren,3,2,18,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,ricciardo,Daniel Ricciardo,rb,RB,9,3,15,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,piastri,Oscar Piastri,mclaren,McLaren,10,4,12,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,perez,Sergio Pérez,red_bull,Red Bull Racing,7,5,10,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,alonso,Fernando Alonso,aston_martin,Aston Martin,1,6,8,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,stroll,Lance Stroll,aston_martin,Aston Martin,4,7,6,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,russell,George Russell,mercedes,Mercedes,5,8,4,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,zhou,Zhou Guanyu,sauber,Kick Sauber,8,9,2,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,sainz,Carlos Sainz,ferrari,Ferrari,11,10,1,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,leclerc,Charles Leclerc,ferrari,Ferrari,6,11,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,ocon,Esteban Ocon,alpine,Alpine,12,12,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,hamilton,Lewis Hamilton,mercedes,Mercedes,15,13,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,tsunoda,Yuki Tsunoda,rb,RB,14,14,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,hulkenberg,Nico Hülkenberg,haas,Haas,18,15,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,albon,Alex Albon,williams,Williams,17,16,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,gasly,Pierre Gasly,alpine,Alpine,16,17,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,bottas,Valtteri Bottas,sauber,Kick Sauber,19,18,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,sargeant,Logan Sargeant,williams,Williams,20,19,0,Finished
+2022,21,São Paulo Grand Prix,2022-10-29,interlagos,magnussen,Kevin Magnussen,haas,Haas,13,20,0,Retired
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,piastri,Oscar Piastri,mclaren,McLaren,1,1,25,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,leclerc,Charles Leclerc,ferrari,Ferrari,2,2,18,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,hamilton,Lewis Hamilton,mercedes,Mercedes,4,3,15,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,alonso,Fernando Alonso,aston_martin,Aston Martin,7,4,12,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,12,5,10,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,norris,Lando Norris,mclaren,McLaren,5,6,8,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,russell,George Russell,mercedes,Mercedes,9,7,6,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,sainz,Carlos Sainz,ferrari,Ferrari,3,8,4,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,gasly,Pierre Gasly,alpine,Alpine,14,9,2,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,hulkenberg,Nico Hülkenberg,haas,Haas,6,10,1,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,tsunoda,Yuki Tsunoda,rb,RB,16,11,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,stroll,Lance Stroll,aston_martin,Aston Martin,10,12,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,magnussen,Kevin Magnussen,haas,Haas,15,13,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,ocon,Esteban Ocon,alpine,Alpine,18,14,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,sargeant,Logan Sargeant,williams,Williams,13,15,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,albon,Alex Albon,williams,Williams,17,16,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,zhou,Zhou Guanyu,sauber,Kick Sauber,20,17,0,Finished
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,perez,Sergio Pérez,red_bull,Red Bull Racing,11,18,0,Retired
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,ricciardo,Daniel Ricciardo,rb,RB,8,19,0,Retired
+2022,22,Abu Dhabi Grand Prix,2022-11-10,yas_marina,bottas,Valtteri Bottas,sauber,Kick Sauber,19,20,0,Retired
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,alonso,Fernando Alonso,aston_martin,Aston Martin,8,1,25,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,tsunoda,Yuki Tsunoda,rb,RB,6,2,18,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,hamilton,Lewis Hamilton,mercedes,Mercedes,5,3,15,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,4,12,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,sainz,Carlos Sainz,ferrari,Ferrari,4,5,10,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,leclerc,Charles Leclerc,ferrari,Ferrari,7,6,8,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,ocon,Esteban Ocon,alpine,Alpine,12,7,6,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,albon,Alex Albon,williams,Williams,20,8,4,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,perez,Sergio Pérez,red_bull,Red Bull Racing,11,9,2,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,bottas,Valtteri Bottas,sauber,Kick Sauber,17,10,1,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,zhou,Zhou Guanyu,sauber,Kick Sauber,13,11,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,hulkenberg,Nico Hülkenberg,haas,Haas,18,12,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,piastri,Oscar Piastri,mclaren,McLaren,9,13,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,stroll,Lance Stroll,aston_martin,Aston Martin,10,14,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,gasly,Pierre Gasly,alpine,Alpine,14,15,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,sargeant,Logan Sargeant,williams,Williams,15,16,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,magnussen,Kevin Magnussen,haas,Haas,19,17,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,ricciardo,Daniel Ricciardo,rb,RB,16,18,0,Finished
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,russell,George Russell,mercedes,Mercedes,2,19,0,Retired
+2023,1,Bahrain Grand Prix,2023-03-03,bahrain,norris,Lando Norris,mclaren,McLaren,3,20,0,Retired
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,perez,Sergio Pérez,red_bull,Red Bull Racing,2,1,25,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,russell,George Russell,mercedes,Mercedes,4,3,15,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,alonso,Fernando Alonso,aston_martin,Aston Martin,6,4,12,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,hamilton,Lewis Hamilton,mercedes,Mercedes,10,5,10,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,leclerc,Charles Leclerc,ferrari,Ferrari,3,6,8,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,norris,Lando Norris,mclaren,McLaren,5,7,6,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,piastri,Oscar Piastri,mclaren,McLaren,7,8,4,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,sargeant,Logan Sargeant,williams,Williams,9,9,2,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,sainz,Carlos Sainz,ferrari,Ferrari,11,10,1,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,bottas,Valtteri Bottas,sauber,Kick Sauber,12,11,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,tsunoda,Yuki Tsunoda,rb,RB,8,12,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,albon,Alex Albon,williams,Williams,14,13,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,stroll,Lance Stroll,aston_martin,Aston Martin,13,14,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,hulkenberg,Nico Hülkenberg,haas,Haas,15,15,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,ocon,Esteban Ocon,alpine,Alpine,20,16,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,magnussen,Kevin Magnussen,haas,Haas,19,17,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,ricciardo,Daniel Ricciardo,rb,RB,17,18,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,zhou,Zhou Guanyu,sauber,Kick Sauber,18,19,0,Finished
+2023,2,Saudi Arabian Grand Prix,2023-03-15,jeddah,gasly,Pierre Gasly,alpine,Alpine,16,20,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,leclerc,Charles Leclerc,ferrari,Ferrari,4,2,18,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,tsunoda,Yuki Tsunoda,rb,RB,3,3,15,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,hamilton,Lewis Hamilton,mercedes,Mercedes,1,4,12,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,sainz,Carlos Sainz,ferrari,Ferrari,8,5,10,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,stroll,Lance Stroll,aston_martin,Aston Martin,14,6,8,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,russell,George Russell,mercedes,Mercedes,9,7,6,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,alonso,Fernando Alonso,aston_martin,Aston Martin,7,8,4,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,albon,Alex Albon,williams,Williams,10,9,2,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,sargeant,Logan Sargeant,williams,Williams,18,10,1,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,piastri,Oscar Piastri,mclaren,McLaren,15,11,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,ricciardo,Daniel Ricciardo,rb,RB,11,12,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,gasly,Pierre Gasly,alpine,Alpine,19,13,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,zhou,Zhou Guanyu,sauber,Kick Sauber,17,14,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,ocon,Esteban Ocon,alpine,Alpine,16,15,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,hulkenberg,Nico Hülkenberg,haas,Haas,12,16,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,magnussen,Kevin Magnussen,haas,Haas,13,17,0,Finished
+2023,3,Australian Grand Prix,2023-03-27,albert_park,perez,Sergio Pérez,red_bull,Red Bull Racing,6,18,0,Retired
+2023,3,Australian Grand Prix,2023-03-27,albert_park,norris,Lando Norris,mclaren,McLaren,5,19,0,Retired
+2023,3,Australian Grand Prix,2023-03-27,albert_park,bottas,Valtteri Bottas,sauber,Kick Sauber,20,20,0,Retired
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,leclerc,Charles Leclerc,ferrari,Ferrari,1,2,18,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,piastri,Oscar Piastri,mclaren,McLaren,4,3,15,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,sainz,Carlos Sainz,ferrari,Ferrari,8,4,12,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,hamilton,Lewis Hamilton,mercedes,Mercedes,6,5,10,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,perez,Sergio Pérez,red_bull,Red Bull Racing,3,6,8,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,alonso,Fernando Alonso,aston_martin,Aston Martin,10,7,6,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,zhou,Zhou Guanyu,sauber,Kick Sauber,7,8,4,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,norris,Lando Norris,mclaren,McLaren,5,9,2,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,albon,Alex Albon,williams,Williams,12,10,1,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,russell,George Russell,mercedes,Mercedes,11,11,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,stroll,Lance Stroll,aston_martin,Aston Martin,14,12,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,ocon,Esteban Ocon,alpine,Alpine,13,13,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,tsunoda,Yuki Tsunoda,rb,RB,9,14,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,magnussen,Kevin Magnussen,haas,Haas,15,15,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,ricciardo,Daniel Ricciardo,rb,RB,17,16,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,hulkenberg,Nico Hülkenberg,haas,Haas,16,17,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,bottas,Valtteri Bottas,sauber,Kick Sauber,18,18,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,sargeant,Logan Sargeant,williams,Williams,19,19,0,Finished
+2023,4,Japanese Grand Prix,2023-04-08,suzuka,gasly,Pierre Gasly,alpine,Alpine,20,20,0,Retired
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,piastri,Oscar Piastri,mclaren,McLaren,3,1,25,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,perez,Sergio Pérez,red_bull,Red Bull Racing,8,2,18,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,ricciardo,Daniel Ricciardo,rb,RB,5,3,15,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,sainz,Carlos Sainz,ferrari,Ferrari,6,4,12,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,russell,George Russell,mercedes,Mercedes,7,5,10,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,tsunoda,Yuki Tsunoda,rb,RB,12,6,8,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,alonso,Fernando Alonso,aston_martin,Aston Martin,13,7,6,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,leclerc,Charles Leclerc,ferrari,Ferrari,4,8,4,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,magnussen,Kevin Magnussen,haas,Haas,16,9,2,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,albon,Alex Albon,williams,Williams,10,10,1,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,gasly,Pierre Gasly,alpine,Alpine,11,11,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,zhou,Zhou Guanyu,sauber,Kick Sauber,14,12,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,stroll,Lance Stroll,aston_martin,Aston Martin,15,13,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,ocon,Esteban Ocon,alpine,Alpine,18,14,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,sargeant,Logan Sargeant,williams,Williams,19,15,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,hulkenberg,Nico Hülkenberg,haas,Haas,17,16,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,bottas,Valtteri Bottas,sauber,Kick Sauber,20,17,0,Finished
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,norris,Lando Norris,mclaren,McLaren,1,18,0,Retired
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,19,0,Retired
+2023,5,Chinese Grand Prix,2023-04-20,shanghai,hamilton,Lewis Hamilton,mercedes,Mercedes,9,20,0,Retired
+2023,6,Miami Grand Prix,2023-05-02,miami,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,russell,George Russell,mercedes,Mercedes,3,2,18,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,albon,Alex Albon,williams,Williams,7,3,15,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,norris,Lando Norris,mclaren,McLaren,4,4,12,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,alonso,Fernando Alonso,aston_martin,Aston Martin,2,5,10,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,leclerc,Charles Leclerc,ferrari,Ferrari,11,6,8,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,hamilton,Lewis Hamilton,mercedes,Mercedes,10,7,6,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,piastri,Oscar Piastri,mclaren,McLaren,5,8,4,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,ricciardo,Daniel Ricciardo,rb,RB,9,9,2,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,sainz,Carlos Sainz,ferrari,Ferrari,12,10,1,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,bottas,Valtteri Bottas,sauber,Kick Sauber,13,11,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,gasly,Pierre Gasly,alpine,Alpine,14,12,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,stroll,Lance Stroll,aston_martin,Aston Martin,8,13,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,sargeant,Logan Sargeant,williams,Williams,15,14,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,zhou,Zhou Guanyu,sauber,Kick Sauber,17,15,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,magnussen,Kevin Magnussen,haas,Haas,16,16,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,ocon,Esteban Ocon,alpine,Alpine,18,17,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,tsunoda,Yuki Tsunoda,rb,RB,19,18,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,hulkenberg,Nico Hülkenberg,haas,Haas,20,19,0,Finished
+2023,6,Miami Grand Prix,2023-05-02,miami,perez,Sergio Pérez,red_bull,Red Bull Racing,6,20,0,Retired
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,hamilton,Lewis Hamilton,mercedes,Mercedes,3,2,18,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,russell,George Russell,mercedes,Mercedes,7,3,15,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,sainz,Carlos Sainz,ferrari,Ferrari,2,4,12,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,leclerc,Charles Leclerc,ferrari,Ferrari,8,5,10,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,alonso,Fernando Alonso,aston_martin,Aston Martin,4,6,8,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,ricciardo,Daniel Ricciardo,rb,RB,16,7,6,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,bottas,Valtteri Bottas,sauber,Kick Sauber,18,8,4,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,norris,Lando Norris,mclaren,McLaren,10,9,2,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,ocon,Esteban Ocon,alpine,Alpine,5,10,1,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,zhou,Zhou Guanyu,sauber,Kick Sauber,14,11,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,perez,Sergio Pérez,red_bull,Red Bull Racing,12,12,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,albon,Alex Albon,williams,Williams,9,13,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,stroll,Lance Stroll,aston_martin,Aston Martin,17,14,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,piastri,Oscar Piastri,mclaren,McLaren,15,15,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,tsunoda,Yuki Tsunoda,rb,RB,6,16,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,sargeant,Logan Sargeant,williams,Williams,11,17,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,gasly,Pierre Gasly,alpine,Alpine,20,18,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,magnussen,Kevin Magnussen,haas,Haas,13,19,0,Finished
+2023,7,Emilia Romagna Grand Prix,2023-05-14,imola,hulkenberg,Nico Hülkenberg,haas,Haas,19,20,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,4,1,25,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,leclerc,Charles Leclerc,ferrari,Ferrari,7,2,18,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,russell,George Russell,mercedes,Mercedes,1,3,15,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,sainz,Carlos Sainz,ferrari,Ferrari,2,4,12,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,hamilton,Lewis Hamilton,mercedes,Mercedes,3,5,10,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,norris,Lando Norris,mclaren,McLaren,6,6,8,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,ocon,Esteban Ocon,alpine,Alpine,10,7,6,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,alonso,Fernando Alonso,aston_martin,Aston Martin,5,8,4,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,bottas,Valtteri Bottas,sauber,Kick Sauber,11,9,2,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,perez,Sergio Pérez,red_bull,Red Bull Racing,9,10,1,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,gasly,Pierre Gasly,alpine,Alpine,13,11,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,piastri,Oscar Piastri,mclaren,McLaren,8,12,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,stroll,Lance Stroll,aston_martin,Aston Martin,14,13,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,magnussen,Kevin Magnussen,haas,Haas,12,14,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,sargeant,Logan Sargeant,williams,Williams,15,15,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,albon,Alex Albon,williams,Williams,17,16,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,hulkenberg,Nico Hülkenberg,haas,Haas,18,17,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,tsunoda,Yuki Tsunoda,rb,RB,20,18,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,zhou,Zhou Guanyu,sauber,Kick Sauber,19,19,0,Finished
+2023,8,Monaco Grand Prix,2023-05-26,monaco,ricciardo,Daniel Ricciardo,rb,RB,16,20,0,Retired
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,hamilton,Lewis Hamilton,mercedes,Mercedes,2,1,25,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,leclerc,Charles Leclerc,ferrari,Ferrari,3,3,15,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,piastri,Oscar Piastri,mclaren,McLaren,4,4,12,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,perez,Sergio Pérez,red_bull,Red Bull Racing,13,5,10,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,russell,George Russell,mercedes,Mercedes,6,6,8,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,sainz,Carlos Sainz,ferrari,Ferrari,5,7,6,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,bottas,Valtteri Bottas,sauber,Kick Sauber,8,8,4,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,alonso,Fernando Alonso,aston_martin,Aston Martin,7,9,2,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,stroll,Lance Stroll,aston_martin,Aston Martin,18,10,1,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,norris,Lando Norris,mclaren,McLaren,9,11,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,albon,Alex Albon,williams,Williams,10,12,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,ricciardo,Daniel Ricciardo,rb,RB,14,13,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,tsunoda,Yuki Tsunoda,rb,RB,11,14,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,ocon,Esteban Ocon,alpine,Alpine,12,15,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,zhou,Zhou Guanyu,sauber,Kick Sauber,17,16,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,hulkenberg,Nico Hülkenberg,haas,Haas,15,17,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,magnussen,Kevin Magnussen,haas,Haas,19,18,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,gasly,Pierre Gasly,alpine,Alpine,20,19,0,Finished
+2023,9,Canadian Grand Prix,2023-06-07,villeneuve,sargeant,Logan Sargeant,williams,Williams,16,20,0,Retired
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,hamilton,Lewis Hamilton,mercedes,Mercedes,4,2,18,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,sainz,Carlos Sainz,ferrari,Ferrari,1,3,15,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,perez,Sergio Pérez,red_bull,Red Bull Racing,8,4,12,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,leclerc,Charles Leclerc,ferrari,Ferrari,6,5,10,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,albon,Alex Albon,williams,Williams,3,6,8,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,gasly,Pierre Gasly,alpine,Alpine,10,7,6,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,norris,Lando Norris,mclaren,McLaren,13,8,4,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,alonso,Fernando Alonso,aston_martin,Aston Martin,9,9,2,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,ocon,Esteban Ocon,alpine,Alpine,14,10,1,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,magnussen,Kevin Magnussen,haas,Haas,16,11,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,ricciardo,Daniel Ricciardo,rb,RB,18,12,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,russell,George Russell,mercedes,Mercedes,12,13,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,bottas,Valtteri Bottas,sauber,Kick Sauber,15,14,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,tsunoda,Yuki Tsunoda,rb,RB,11,15,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,zhou,Zhou Guanyu,sauber,Kick Sauber,20,16,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,stroll,Lance Stroll,aston_martin,Aston Martin,17,17,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,sargeant,Logan Sargeant,williams,Williams,19,18,0,Finished
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,piastri,Oscar Piastri,mclaren,McLaren,5,19,0,Retired
+2023,10,Spanish Grand Prix,2023-06-19,catalunya,hulkenberg,Nico Hülkenberg,haas,Haas,7,20,0,Retired
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,hamilton,Lewis Hamilton,mercedes,Mercedes,4,1,25,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,russell,George Russell,mercedes,Mercedes,3,3,15,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,norris,Lando Norris,mclaren,McLaren,7,4,12,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,perez,Sergio Pérez,red_bull,Red Bull Racing,2,5,10,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,alonso,Fernando Alonso,aston_martin,Aston Martin,8,6,8,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,sainz,Carlos Sainz,ferrari,Ferrari,6,7,6,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,piastri,Oscar Piastri,mclaren,McLaren,10,8,4,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,gasly,Pierre Gasly,alpine,Alpine,9,9,2,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,leclerc,Charles Leclerc,ferrari,Ferrari,5,10,1,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,zhou,Zhou Guanyu,sauber,Kick Sauber,13,11,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,tsunoda,Yuki Tsunoda,rb,RB,16,12,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,sargeant,Logan Sargeant,williams,Williams,15,13,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,hulkenberg,Nico Hülkenberg,haas,Haas,12,14,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,albon,Alex Albon,williams,Williams,11,15,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,magnussen,Kevin Magnussen,haas,Haas,14,16,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,stroll,Lance Stroll,aston_martin,Aston Martin,18,17,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,ricciardo,Daniel Ricciardo,rb,RB,19,18,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,ocon,Esteban Ocon,alpine,Alpine,20,19,0,Finished
+2023,11,Austrian Grand Prix,2023-07-01,red_bull_ring,bottas,Valtteri Bottas,sauber,Kick Sauber,17,20,0,Retired
+2023,12,British Grand Prix,2023-07-13,silverstone,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,leclerc,Charles Leclerc,ferrari,Ferrari,3,2,18,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,norris,Lando Norris,mclaren,McLaren,5,3,15,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,hamilton,Lewis Hamilton,mercedes,Mercedes,4,4,12,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,sainz,Carlos Sainz,ferrari,Ferrari,6,5,10,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,ocon,Esteban Ocon,alpine,Alpine,8,6,8,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,perez,Sergio Pérez,red_bull,Red Bull Racing,9,7,6,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,alonso,Fernando Alonso,aston_martin,Aston Martin,10,8,4,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,magnussen,Kevin Magnussen,haas,Haas,7,9,2,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,tsunoda,Yuki Tsunoda,rb,RB,16,10,1,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,albon,Alex Albon,williams,Williams,13,11,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,stroll,Lance Stroll,aston_martin,Aston Martin,11,12,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,ricciardo,Daniel Ricciardo,rb,RB,14,13,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,piastri,Oscar Piastri,mclaren,McLaren,15,14,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,hulkenberg,Nico Hülkenberg,haas,Haas,12,15,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,sargeant,Logan Sargeant,williams,Williams,18,16,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,zhou,Zhou Guanyu,sauber,Kick Sauber,20,17,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,bottas,Valtteri Bottas,sauber,Kick Sauber,19,18,0,Finished
+2023,12,British Grand Prix,2023-07-13,silverstone,russell,George Russell,mercedes,Mercedes,2,19,0,Retired
+2023,12,British Grand Prix,2023-07-13,silverstone,gasly,Pierre Gasly,alpine,Alpine,17,20,0,Retired
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,leclerc,Charles Leclerc,ferrari,Ferrari,1,1,25,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,5,2,18,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,hamilton,Lewis Hamilton,mercedes,Mercedes,3,3,15,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,ocon,Esteban Ocon,alpine,Alpine,7,4,12,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,sainz,Carlos Sainz,ferrari,Ferrari,2,5,10,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,alonso,Fernando Alonso,aston_martin,Aston Martin,6,6,8,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,magnussen,Kevin Magnussen,haas,Haas,12,7,6,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,perez,Sergio Pérez,red_bull,Red Bull Racing,8,8,4,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,norris,Lando Norris,mclaren,McLaren,11,9,2,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,gasly,Pierre Gasly,alpine,Alpine,10,10,1,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,albon,Alex Albon,williams,Williams,9,11,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,stroll,Lance Stroll,aston_martin,Aston Martin,13,12,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,bottas,Valtteri Bottas,sauber,Kick Sauber,15,13,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,ricciardo,Daniel Ricciardo,rb,RB,17,14,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,zhou,Zhou Guanyu,sauber,Kick Sauber,14,15,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,tsunoda,Yuki Tsunoda,rb,RB,18,16,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,hulkenberg,Nico Hülkenberg,haas,Haas,16,17,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,russell,George Russell,mercedes,Mercedes,19,18,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,sargeant,Logan Sargeant,williams,Williams,20,19,0,Finished
+2023,13,Hungarian Grand Prix,2023-07-25,hungaroring,piastri,Oscar Piastri,mclaren,McLaren,4,20,0,Retired
+2023,14,Belgian Grand Prix,2023-08-06,spa,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,hamilton,Lewis Hamilton,mercedes,Mercedes,2,2,18,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,piastri,Oscar Piastri,mclaren,McLaren,3,3,15,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,perez,Sergio Pérez,red_bull,Red Bull Racing,9,4,12,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,russell,George Russell,mercedes,Mercedes,16,5,10,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,norris,Lando Norris,mclaren,McLaren,8,6,8,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,sainz,Carlos Sainz,ferrari,Ferrari,7,7,6,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,alonso,Fernando Alonso,aston_martin,Aston Martin,5,8,4,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,albon,Alex Albon,williams,Williams,18,9,2,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,ocon,Esteban Ocon,alpine,Alpine,6,10,1,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,ricciardo,Daniel Ricciardo,rb,RB,12,11,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,stroll,Lance Stroll,aston_martin,Aston Martin,13,12,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,hulkenberg,Nico Hülkenberg,haas,Haas,10,13,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,zhou,Zhou Guanyu,sauber,Kick Sauber,19,14,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,sargeant,Logan Sargeant,williams,Williams,20,15,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,bottas,Valtteri Bottas,sauber,Kick Sauber,15,16,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,tsunoda,Yuki Tsunoda,rb,RB,17,17,0,Finished
+2023,14,Belgian Grand Prix,2023-08-06,spa,leclerc,Charles Leclerc,ferrari,Ferrari,4,18,0,Retired
+2023,14,Belgian Grand Prix,2023-08-06,spa,gasly,Pierre Gasly,alpine,Alpine,11,19,0,Retired
+2023,14,Belgian Grand Prix,2023-08-06,spa,magnussen,Kevin Magnussen,haas,Haas,14,20,0,Retired
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,hamilton,Lewis Hamilton,mercedes,Mercedes,4,2,18,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,piastri,Oscar Piastri,mclaren,McLaren,7,3,15,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,norris,Lando Norris,mclaren,McLaren,5,4,12,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,hulkenberg,Nico Hülkenberg,haas,Haas,3,5,10,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,sainz,Carlos Sainz,ferrari,Ferrari,6,6,8,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,alonso,Fernando Alonso,aston_martin,Aston Martin,8,7,6,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,gasly,Pierre Gasly,alpine,Alpine,12,8,4,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,ocon,Esteban Ocon,alpine,Alpine,17,9,2,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,zhou,Zhou Guanyu,sauber,Kick Sauber,10,10,1,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,perez,Sergio Pérez,red_bull,Red Bull Racing,11,11,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,tsunoda,Yuki Tsunoda,rb,RB,9,12,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,russell,George Russell,mercedes,Mercedes,14,13,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,magnussen,Kevin Magnussen,haas,Haas,13,14,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,bottas,Valtteri Bottas,sauber,Kick Sauber,16,15,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,ricciardo,Daniel Ricciardo,rb,RB,15,16,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,stroll,Lance Stroll,aston_martin,Aston Martin,20,17,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,sargeant,Logan Sargeant,williams,Williams,19,18,0,Finished
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,leclerc,Charles Leclerc,ferrari,Ferrari,2,19,0,Retired
+2023,15,Dutch Grand Prix,2023-08-18,zandvoort,albon,Alex Albon,williams,Williams,18,20,0,Retired
+2023,16,Italian Grand Prix,2023-08-30,monza,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,norris,Lando Norris,mclaren,McLaren,3,2,18,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,sainz,Carlos Sainz,ferrari,Ferrari,2,3,15,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,magnussen,Kevin Magnussen,haas,Haas,4,4,12,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,hamilton,Lewis Hamilton,mercedes,Mercedes,7,5,10,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,russell,George Russell,mercedes,Mercedes,8,6,8,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,perez,Sergio Pérez,red_bull,Red Bull Racing,5,7,6,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,gasly,Pierre Gasly,alpine,Alpine,6,8,4,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,leclerc,Charles Leclerc,ferrari,Ferrari,14,9,2,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,piastri,Oscar Piastri,mclaren,McLaren,13,10,1,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,ocon,Esteban Ocon,alpine,Alpine,15,11,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,hulkenberg,Nico Hülkenberg,haas,Haas,16,12,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,ricciardo,Daniel Ricciardo,rb,RB,12,13,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,bottas,Valtteri Bottas,sauber,Kick Sauber,9,14,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,tsunoda,Yuki Tsunoda,rb,RB,10,15,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,alonso,Fernando Alonso,aston_martin,Aston Martin,17,16,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,albon,Alex Albon,williams,Williams,19,17,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,stroll,Lance Stroll,aston_martin,Aston Martin,18,18,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,sargeant,Logan Sargeant,williams,Williams,20,19,0,Finished
+2023,16,Italian Grand Prix,2023-08-30,monza,zhou,Zhou Guanyu,sauber,Kick Sauber,11,20,0,Retired
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,norris,Lando Norris,mclaren,McLaren,1,1,25,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,sainz,Carlos Sainz,ferrari,Ferrari,7,2,18,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,leclerc,Charles Leclerc,ferrari,Ferrari,2,3,15,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,russell,George Russell,mercedes,Mercedes,4,4,12,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,hamilton,Lewis Hamilton,mercedes,Mercedes,5,5,10,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,piastri,Oscar Piastri,mclaren,McLaren,3,6,8,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,6,7,6,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,ricciardo,Daniel Ricciardo,rb,RB,9,8,4,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,perez,Sergio Pérez,red_bull,Red Bull Racing,13,9,2,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,stroll,Lance Stroll,aston_martin,Aston Martin,10,10,1,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,bottas,Valtteri Bottas,sauber,Kick Sauber,16,11,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,albon,Alex Albon,williams,Williams,11,12,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,magnussen,Kevin Magnussen,haas,Haas,12,13,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,alonso,Fernando Alonso,aston_martin,Aston Martin,8,14,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,tsunoda,Yuki Tsunoda,rb,RB,17,15,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,gasly,Pierre Gasly,alpine,Alpine,19,16,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,ocon,Esteban Ocon,alpine,Alpine,14,17,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,zhou,Zhou Guanyu,sauber,Kick Sauber,15,18,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,hulkenberg,Nico Hülkenberg,haas,Haas,18,19,0,Finished
+2023,17,Azerbaijan Grand Prix,2023-09-11,baku,sargeant,Logan Sargeant,williams,Williams,20,20,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,sainz,Carlos Sainz,ferrari,Ferrari,1,1,25,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,piastri,Oscar Piastri,mclaren,McLaren,2,2,18,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,russell,George Russell,mercedes,Mercedes,6,3,15,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,norris,Lando Norris,mclaren,McLaren,4,4,12,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,leclerc,Charles Leclerc,ferrari,Ferrari,5,5,10,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,6,8,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,ocon,Esteban Ocon,alpine,Alpine,14,7,6,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,hamilton,Lewis Hamilton,mercedes,Mercedes,11,8,4,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,ricciardo,Daniel Ricciardo,rb,RB,9,9,2,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,magnussen,Kevin Magnussen,haas,Haas,12,10,1,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,tsunoda,Yuki Tsunoda,rb,RB,13,11,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,perez,Sergio Pérez,red_bull,Red Bull Racing,10,12,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,alonso,Fernando Alonso,aston_martin,Aston Martin,8,13,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,bottas,Valtteri Bottas,sauber,Kick Sauber,17,14,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,hulkenberg,Nico Hülkenberg,haas,Haas,15,15,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,stroll,Lance Stroll,aston_martin,Aston Martin,16,16,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,albon,Alex Albon,williams,Williams,18,17,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,sargeant,Logan Sargeant,williams,Williams,19,18,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,zhou,Zhou Guanyu,sauber,Kick Sauber,20,19,0,Finished
+2023,18,Singapore Grand Prix,2023-09-23,marina_bay,gasly,Pierre Gasly,alpine,Alpine,7,20,0,Retired
+2023,19,United States Grand Prix,2023-10-05,americas,leclerc,Charles Leclerc,ferrari,Ferrari,1,1,25,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,alonso,Fernando Alonso,aston_martin,Aston Martin,3,2,18,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,piastri,Oscar Piastri,mclaren,McLaren,6,3,15,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,4,4,12,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,ricciardo,Daniel Ricciardo,rb,RB,2,5,10,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,sainz,Carlos Sainz,ferrari,Ferrari,5,6,8,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,russell,George Russell,mercedes,Mercedes,8,7,6,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,norris,Lando Norris,mclaren,McLaren,7,8,4,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,gasly,Pierre Gasly,alpine,Alpine,14,9,2,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,sargeant,Logan Sargeant,williams,Williams,12,10,1,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,tsunoda,Yuki Tsunoda,rb,RB,9,11,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,hamilton,Lewis Hamilton,mercedes,Mercedes,11,12,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,perez,Sergio Pérez,red_bull,Red Bull Racing,10,13,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,ocon,Esteban Ocon,alpine,Alpine,17,14,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,albon,Alex Albon,williams,Williams,15,15,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,magnussen,Kevin Magnussen,haas,Haas,20,16,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,zhou,Zhou Guanyu,sauber,Kick Sauber,13,17,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,stroll,Lance Stroll,aston_martin,Aston Martin,16,18,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,bottas,Valtteri Bottas,sauber,Kick Sauber,19,19,0,Finished
+2023,19,United States Grand Prix,2023-10-05,americas,hulkenberg,Nico Hülkenberg,haas,Haas,18,20,0,Retired
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,piastri,Oscar Piastri,mclaren,McLaren,1,1,25,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,sainz,Carlos Sainz,ferrari,Ferrari,6,2,18,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,russell,George Russell,mercedes,Mercedes,2,3,15,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,norris,Lando Norris,mclaren,McLaren,8,4,12,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,perez,Sergio Pérez,red_bull,Red Bull Racing,4,5,10,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,leclerc,Charles Leclerc,ferrari,Ferrari,3,6,8,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,5,7,6,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,alonso,Fernando Alonso,aston_martin,Aston Martin,13,8,4,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,albon,Alex Albon,williams,Williams,10,9,2,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,magnussen,Kevin Magnussen,haas,Haas,9,10,1,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,ricciardo,Daniel Ricciardo,rb,RB,7,11,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,bottas,Valtteri Bottas,sauber,Kick Sauber,15,12,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,ocon,Esteban Ocon,alpine,Alpine,19,13,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,tsunoda,Yuki Tsunoda,rb,RB,20,14,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,hulkenberg,Nico Hülkenberg,haas,Haas,12,15,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,sargeant,Logan Sargeant,williams,Williams,16,16,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,zhou,Zhou Guanyu,sauber,Kick Sauber,17,17,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,gasly,Pierre Gasly,alpine,Alpine,18,18,0,Finished
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,hamilton,Lewis Hamilton,mercedes,Mercedes,11,19,0,Retired
+2023,20,Mexico City Grand Prix,2023-10-17,rodriguez,stroll,Lance Stroll,aston_martin,Aston Martin,14,20,0,Retired
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,norris,Lando Norris,mclaren,McLaren,2,1,25,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,piastri,Oscar Piastri,mclaren,McLaren,1,2,18,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,gasly,Pierre Gasly,alpine,Alpine,7,3,15,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,alonso,Fernando Alonso,aston_martin,Aston Martin,5,4,12,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,5,10,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,russell,George Russell,mercedes,Mercedes,8,6,8,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,sainz,Carlos Sainz,ferrari,Ferrari,10,7,6,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,leclerc,Charles Leclerc,ferrari,Ferrari,4,8,4,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,stroll,Lance Stroll,aston_martin,Aston Martin,11,9,2,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,ricciardo,Daniel Ricciardo,rb,RB,12,10,1,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,ocon,Esteban Ocon,alpine,Alpine,18,11,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,zhou,Zhou Guanyu,sauber,Kick Sauber,14,12,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,tsunoda,Yuki Tsunoda,rb,RB,13,13,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,bottas,Valtteri Bottas,sauber,Kick Sauber,19,14,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,magnussen,Kevin Magnussen,haas,Haas,9,15,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,albon,Alex Albon,williams,Williams,15,16,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,hulkenberg,Nico Hülkenberg,haas,Haas,17,17,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,sargeant,Logan Sargeant,williams,Williams,20,18,0,Finished
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,hamilton,Lewis Hamilton,mercedes,Mercedes,6,19,0,Retired
+2023,21,São Paulo Grand Prix,2023-10-29,interlagos,perez,Sergio Pérez,red_bull,Red Bull Racing,16,20,0,Retired
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,norris,Lando Norris,mclaren,McLaren,2,1,25,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,piastri,Oscar Piastri,mclaren,McLaren,8,3,15,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,sainz,Carlos Sainz,ferrari,Ferrari,4,4,12,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,perez,Sergio Pérez,red_bull,Red Bull Racing,3,5,10,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,ricciardo,Daniel Ricciardo,rb,RB,12,6,8,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,russell,George Russell,mercedes,Mercedes,9,7,6,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,hamilton,Lewis Hamilton,mercedes,Mercedes,5,8,4,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,leclerc,Charles Leclerc,ferrari,Ferrari,7,9,2,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,alonso,Fernando Alonso,aston_martin,Aston Martin,6,10,1,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,stroll,Lance Stroll,aston_martin,Aston Martin,10,11,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,tsunoda,Yuki Tsunoda,rb,RB,14,12,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,gasly,Pierre Gasly,alpine,Alpine,11,13,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,bottas,Valtteri Bottas,sauber,Kick Sauber,16,14,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,hulkenberg,Nico Hülkenberg,haas,Haas,18,15,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,zhou,Zhou Guanyu,sauber,Kick Sauber,17,16,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,albon,Alex Albon,williams,Williams,15,17,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,sargeant,Logan Sargeant,williams,Williams,19,18,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,magnussen,Kevin Magnussen,haas,Haas,20,19,0,Finished
+2023,22,Abu Dhabi Grand Prix,2023-11-10,yas_marina,ocon,Esteban Ocon,alpine,Alpine,13,20,0,Retired
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,alonso,Fernando Alonso,aston_martin,Aston Martin,4,1,25,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,leclerc,Charles Leclerc,ferrari,Ferrari,8,2,18,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,russell,George Russell,mercedes,Mercedes,2,3,15,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,hamilton,Lewis Hamilton,mercedes,Mercedes,3,4,12,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,5,10,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,piastri,Oscar Piastri,mclaren,McLaren,5,6,8,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,norris,Lando Norris,mclaren,McLaren,9,7,6,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,perez,Sergio Pérez,red_bull,Red Bull Racing,6,8,4,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,tsunoda,Yuki Tsunoda,rb,RB,15,9,2,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,sargeant,Logan Sargeant,williams,Williams,16,10,1,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,sainz,Carlos Sainz,ferrari,Ferrari,12,11,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,zhou,Zhou Guanyu,sauber,Kick Sauber,7,12,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,ricciardo,Daniel Ricciardo,rb,RB,11,13,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,hulkenberg,Nico Hülkenberg,haas,Haas,13,14,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,ocon,Esteban Ocon,alpine,Alpine,17,15,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,gasly,Pierre Gasly,alpine,Alpine,18,16,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,albon,Alex Albon,williams,Williams,14,17,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,bottas,Valtteri Bottas,sauber,Kick Sauber,20,18,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,magnussen,Kevin Magnussen,haas,Haas,19,19,0,Finished
+2024,1,Bahrain Grand Prix,2024-03-03,bahrain,stroll,Lance Stroll,aston_martin,Aston Martin,10,20,0,Retired
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,alonso,Fernando Alonso,aston_martin,Aston Martin,4,2,18,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,hamilton,Lewis Hamilton,mercedes,Mercedes,1,3,15,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,norris,Lando Norris,mclaren,McLaren,5,4,12,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,sainz,Carlos Sainz,ferrari,Ferrari,6,5,10,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,russell,George Russell,mercedes,Mercedes,7,6,8,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,leclerc,Charles Leclerc,ferrari,Ferrari,8,7,6,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,perez,Sergio Pérez,red_bull,Red Bull Racing,3,8,4,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,albon,Alex Albon,williams,Williams,10,9,2,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,bottas,Valtteri Bottas,sauber,Kick Sauber,11,10,1,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,piastri,Oscar Piastri,mclaren,McLaren,12,11,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,ocon,Esteban Ocon,alpine,Alpine,14,12,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,sargeant,Logan Sargeant,williams,Williams,18,13,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,gasly,Pierre Gasly,alpine,Alpine,15,14,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,stroll,Lance Stroll,aston_martin,Aston Martin,16,15,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,tsunoda,Yuki Tsunoda,rb,RB,17,16,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,zhou,Zhou Guanyu,sauber,Kick Sauber,19,17,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,hulkenberg,Nico Hülkenberg,haas,Haas,13,18,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,magnussen,Kevin Magnussen,haas,Haas,20,19,0,Finished
+2024,2,Saudi Arabian Grand Prix,2024-03-15,jeddah,ricciardo,Daniel Ricciardo,rb,RB,9,20,0,Retired
+2024,3,Australian Grand Prix,2024-03-27,albert_park,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,1,25,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,perez,Sergio Pérez,red_bull,Red Bull Racing,5,2,18,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,hamilton,Lewis Hamilton,mercedes,Mercedes,1,3,15,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,russell,George Russell,mercedes,Mercedes,2,4,12,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,norris,Lando Norris,mclaren,McLaren,6,5,10,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,sainz,Carlos Sainz,ferrari,Ferrari,4,6,8,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,leclerc,Charles Leclerc,ferrari,Ferrari,7,7,6,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,alonso,Fernando Alonso,aston_martin,Aston Martin,19,8,4,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,ricciardo,Daniel Ricciardo,rb,RB,9,9,2,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,sargeant,Logan Sargeant,williams,Williams,10,10,1,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,piastri,Oscar Piastri,mclaren,McLaren,8,11,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,albon,Alex Albon,williams,Williams,11,12,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,hulkenberg,Nico Hülkenberg,haas,Haas,16,13,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,tsunoda,Yuki Tsunoda,rb,RB,15,14,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,bottas,Valtteri Bottas,sauber,Kick Sauber,12,15,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,magnussen,Kevin Magnussen,haas,Haas,18,16,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,stroll,Lance Stroll,aston_martin,Aston Martin,17,17,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,gasly,Pierre Gasly,alpine,Alpine,13,18,0,Finished
+2024,3,Australian Grand Prix,2024-03-27,albert_park,zhou,Zhou Guanyu,sauber,Kick Sauber,14,19,0,Retired
+2024,3,Australian Grand Prix,2024-03-27,albert_park,ocon,Esteban Ocon,alpine,Alpine,20,20,0,Retired
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,hamilton,Lewis Hamilton,mercedes,Mercedes,1,2,18,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,russell,George Russell,mercedes,Mercedes,3,3,15,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,tsunoda,Yuki Tsunoda,rb,RB,5,4,12,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,piastri,Oscar Piastri,mclaren,McLaren,4,5,10,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,norris,Lando Norris,mclaren,McLaren,6,6,8,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,sainz,Carlos Sainz,ferrari,Ferrari,7,7,6,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,leclerc,Charles Leclerc,ferrari,Ferrari,11,8,4,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,zhou,Zhou Guanyu,sauber,Kick Sauber,12,9,2,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,magnussen,Kevin Magnussen,haas,Haas,8,10,1,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,alonso,Fernando Alonso,aston_martin,Aston Martin,10,11,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,ricciardo,Daniel Ricciardo,rb,RB,13,12,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,albon,Alex Albon,williams,Williams,19,13,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,ocon,Esteban Ocon,alpine,Alpine,16,14,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,gasly,Pierre Gasly,alpine,Alpine,15,15,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,hulkenberg,Nico Hülkenberg,haas,Haas,14,16,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,stroll,Lance Stroll,aston_martin,Aston Martin,18,17,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,sargeant,Logan Sargeant,williams,Williams,20,18,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,bottas,Valtteri Bottas,sauber,Kick Sauber,17,19,0,Finished
+2024,4,Japanese Grand Prix,2024-04-08,suzuka,perez,Sergio Pérez,red_bull,Red Bull Racing,9,20,0,Retired
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,russell,George Russell,mercedes,Mercedes,1,1,25,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,hamilton,Lewis Hamilton,mercedes,Mercedes,3,2,18,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,leclerc,Charles Leclerc,ferrari,Ferrari,4,3,15,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,piastri,Oscar Piastri,mclaren,McLaren,5,4,12,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,5,10,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,albon,Alex Albon,williams,Williams,14,6,8,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,sainz,Carlos Sainz,ferrari,Ferrari,6,7,6,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,norris,Lando Norris,mclaren,McLaren,7,8,4,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,perez,Sergio Pérez,red_bull,Red Bull Racing,8,9,2,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,ocon,Esteban Ocon,alpine,Alpine,9,10,1,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,ricciardo,Daniel Ricciardo,rb,RB,13,11,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,alonso,Fernando Alonso,aston_martin,Aston Martin,11,12,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,stroll,Lance Stroll,aston_martin,Aston Martin,10,13,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,gasly,Pierre Gasly,alpine,Alpine,12,14,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,sargeant,Logan Sargeant,williams,Williams,19,15,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,tsunoda,Yuki Tsunoda,rb,RB,16,16,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,bottas,Valtteri Bottas,sauber,Kick Sauber,18,17,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,magnussen,Kevin Magnussen,haas,Haas,17,18,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,zhou,Zhou Guanyu,sauber,Kick Sauber,20,19,0,Finished
+2024,5,Chinese Grand Prix,2024-04-20,shanghai,hulkenberg,Nico Hülkenberg,haas,Haas,15,20,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,russell,George Russell,mercedes,Mercedes,9,1,25,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,alonso,Fernando Alonso,aston_martin,Aston Martin,8,2,18,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,perez,Sergio Pérez,red_bull,Red Bull Racing,3,3,15,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,bottas,Valtteri Bottas,sauber,Kick Sauber,4,4,12,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,norris,Lando Norris,mclaren,McLaren,11,5,10,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,sainz,Carlos Sainz,ferrari,Ferrari,10,6,8,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,ocon,Esteban Ocon,alpine,Alpine,5,7,6,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,leclerc,Charles Leclerc,ferrari,Ferrari,7,8,4,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,piastri,Oscar Piastri,mclaren,McLaren,6,9,2,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,tsunoda,Yuki Tsunoda,rb,RB,14,10,1,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,magnussen,Kevin Magnussen,haas,Haas,12,11,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,sargeant,Logan Sargeant,williams,Williams,17,12,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,zhou,Zhou Guanyu,sauber,Kick Sauber,13,13,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,hulkenberg,Nico Hülkenberg,haas,Haas,15,14,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,ricciardo,Daniel Ricciardo,rb,RB,18,15,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,albon,Alex Albon,williams,Williams,16,16,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,stroll,Lance Stroll,aston_martin,Aston Martin,19,17,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,gasly,Pierre Gasly,alpine,Alpine,20,18,0,Finished
+2024,6,Miami Grand Prix,2024-05-02,miami,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,19,0,Retired
+2024,6,Miami Grand Prix,2024-05-02,miami,hamilton,Lewis Hamilton,mercedes,Mercedes,2,20,0,Retired
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,norris,Lando Norris,mclaren,McLaren,5,2,18,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,perez,Sergio Pérez,red_bull,Red Bull Racing,4,3,15,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,leclerc,Charles Leclerc,ferrari,Ferrari,3,4,12,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,piastri,Oscar Piastri,mclaren,McLaren,6,5,10,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,hamilton,Lewis Hamilton,mercedes,Mercedes,2,6,8,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,sargeant,Logan Sargeant,williams,Williams,8,7,6,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,albon,Alex Albon,williams,Williams,10,8,4,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,gasly,Pierre Gasly,alpine,Alpine,7,9,2,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,sainz,Carlos Sainz,ferrari,Ferrari,14,10,1,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,russell,George Russell,mercedes,Mercedes,12,11,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,tsunoda,Yuki Tsunoda,rb,RB,15,12,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,alonso,Fernando Alonso,aston_martin,Aston Martin,9,13,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,bottas,Valtteri Bottas,sauber,Kick Sauber,11,14,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,ocon,Esteban Ocon,alpine,Alpine,16,15,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,stroll,Lance Stroll,aston_martin,Aston Martin,13,16,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,magnussen,Kevin Magnussen,haas,Haas,17,17,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,hulkenberg,Nico Hülkenberg,haas,Haas,19,18,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,zhou,Zhou Guanyu,sauber,Kick Sauber,18,19,0,Finished
+2024,7,Emilia Romagna Grand Prix,2024-05-14,imola,ricciardo,Daniel Ricciardo,rb,RB,20,20,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,hamilton,Lewis Hamilton,mercedes,Mercedes,1,1,25,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,perez,Sergio Pérez,red_bull,Red Bull Racing,2,2,18,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,leclerc,Charles Leclerc,ferrari,Ferrari,7,3,15,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,norris,Lando Norris,mclaren,McLaren,4,4,12,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,albon,Alex Albon,williams,Williams,12,5,10,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,russell,George Russell,mercedes,Mercedes,6,6,8,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,sainz,Carlos Sainz,ferrari,Ferrari,10,7,6,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,5,8,4,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,bottas,Valtteri Bottas,sauber,Kick Sauber,14,9,2,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,piastri,Oscar Piastri,mclaren,McLaren,3,10,1,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,ocon,Esteban Ocon,alpine,Alpine,8,11,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,gasly,Pierre Gasly,alpine,Alpine,11,12,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,tsunoda,Yuki Tsunoda,rb,RB,9,13,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,zhou,Zhou Guanyu,sauber,Kick Sauber,15,14,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,alonso,Fernando Alonso,aston_martin,Aston Martin,18,15,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,ricciardo,Daniel Ricciardo,rb,RB,19,16,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,sargeant,Logan Sargeant,williams,Williams,13,17,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,stroll,Lance Stroll,aston_martin,Aston Martin,20,18,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,magnussen,Kevin Magnussen,haas,Haas,16,19,0,Finished
+2024,8,Monaco Grand Prix,2024-05-26,monaco,hulkenberg,Nico Hülkenberg,haas,Haas,17,20,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,hamilton,Lewis Hamilton,mercedes,Mercedes,8,1,25,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,2,18,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,leclerc,Charles Leclerc,ferrari,Ferrari,2,3,15,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,sainz,Carlos Sainz,ferrari,Ferrari,5,4,12,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,russell,George Russell,mercedes,Mercedes,7,5,10,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,perez,Sergio Pérez,red_bull,Red Bull Racing,12,6,8,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,hulkenberg,Nico Hülkenberg,haas,Haas,6,7,6,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,magnussen,Kevin Magnussen,haas,Haas,10,8,4,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,piastri,Oscar Piastri,mclaren,McLaren,11,9,2,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,norris,Lando Norris,mclaren,McLaren,4,10,1,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,stroll,Lance Stroll,aston_martin,Aston Martin,15,11,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,ocon,Esteban Ocon,alpine,Alpine,13,12,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,ricciardo,Daniel Ricciardo,rb,RB,14,13,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,albon,Alex Albon,williams,Williams,9,14,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,tsunoda,Yuki Tsunoda,rb,RB,16,15,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,sargeant,Logan Sargeant,williams,Williams,17,16,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,bottas,Valtteri Bottas,sauber,Kick Sauber,18,17,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,gasly,Pierre Gasly,alpine,Alpine,20,18,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,zhou,Zhou Guanyu,sauber,Kick Sauber,19,19,0,Finished
+2024,9,Canadian Grand Prix,2024-06-07,villeneuve,alonso,Fernando Alonso,aston_martin,Aston Martin,1,20,0,Retired
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,leclerc,Charles Leclerc,ferrari,Ferrari,2,2,18,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,sainz,Carlos Sainz,ferrari,Ferrari,3,3,15,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,gasly,Pierre Gasly,alpine,Alpine,8,4,12,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,norris,Lando Norris,mclaren,McLaren,4,5,10,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,hamilton,Lewis Hamilton,mercedes,Mercedes,6,6,8,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,russell,George Russell,mercedes,Mercedes,9,7,6,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,ocon,Esteban Ocon,alpine,Alpine,10,8,4,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,bottas,Valtteri Bottas,sauber,Kick Sauber,5,9,2,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,alonso,Fernando Alonso,aston_martin,Aston Martin,13,10,1,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,perez,Sergio Pérez,red_bull,Red Bull Racing,7,11,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,piastri,Oscar Piastri,mclaren,McLaren,15,12,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,ricciardo,Daniel Ricciardo,rb,RB,14,13,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,magnussen,Kevin Magnussen,haas,Haas,11,14,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,stroll,Lance Stroll,aston_martin,Aston Martin,16,15,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,albon,Alex Albon,williams,Williams,17,16,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,tsunoda,Yuki Tsunoda,rb,RB,19,17,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,sargeant,Logan Sargeant,williams,Williams,20,18,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,hulkenberg,Nico Hülkenberg,haas,Haas,18,19,0,Finished
+2024,10,Spanish Grand Prix,2024-06-19,catalunya,zhou,Zhou Guanyu,sauber,Kick Sauber,12,20,0,Retired
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,leclerc,Charles Leclerc,ferrari,Ferrari,3,1,25,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,4,2,18,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,sainz,Carlos Sainz,ferrari,Ferrari,5,3,15,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,hamilton,Lewis Hamilton,mercedes,Mercedes,6,4,12,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,norris,Lando Norris,mclaren,McLaren,2,5,10,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,stroll,Lance Stroll,aston_martin,Aston Martin,10,6,8,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,perez,Sergio Pérez,red_bull,Red Bull Racing,7,7,6,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,ocon,Esteban Ocon,alpine,Alpine,11,8,4,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,russell,George Russell,mercedes,Mercedes,8,9,2,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,gasly,Pierre Gasly,alpine,Alpine,9,10,1,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,magnussen,Kevin Magnussen,haas,Haas,19,11,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,sargeant,Logan Sargeant,williams,Williams,15,12,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,bottas,Valtteri Bottas,sauber,Kick Sauber,13,13,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,tsunoda,Yuki Tsunoda,rb,RB,14,14,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,albon,Alex Albon,williams,Williams,16,15,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,ricciardo,Daniel Ricciardo,rb,RB,17,16,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,hulkenberg,Nico Hülkenberg,haas,Haas,12,17,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,alonso,Fernando Alonso,aston_martin,Aston Martin,18,18,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,zhou,Zhou Guanyu,sauber,Kick Sauber,20,19,0,Finished
+2024,11,Austrian Grand Prix,2024-07-01,red_bull_ring,piastri,Oscar Piastri,mclaren,McLaren,1,20,0,Retired
+2024,12,British Grand Prix,2024-07-13,silverstone,leclerc,Charles Leclerc,ferrari,Ferrari,2,1,25,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,2,18,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,norris,Lando Norris,mclaren,McLaren,4,3,15,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,piastri,Oscar Piastri,mclaren,McLaren,6,4,12,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,gasly,Pierre Gasly,alpine,Alpine,15,5,10,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,stroll,Lance Stroll,aston_martin,Aston Martin,9,6,8,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,bottas,Valtteri Bottas,sauber,Kick Sauber,10,7,6,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,russell,George Russell,mercedes,Mercedes,3,8,4,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,hulkenberg,Nico Hülkenberg,haas,Haas,5,9,2,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,perez,Sergio Pérez,red_bull,Red Bull Racing,7,10,1,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,hamilton,Lewis Hamilton,mercedes,Mercedes,12,11,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,sainz,Carlos Sainz,ferrari,Ferrari,14,12,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,zhou,Zhou Guanyu,sauber,Kick Sauber,13,13,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,alonso,Fernando Alonso,aston_martin,Aston Martin,20,14,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,ricciardo,Daniel Ricciardo,rb,RB,16,15,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,tsunoda,Yuki Tsunoda,rb,RB,18,16,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,magnussen,Kevin Magnussen,haas,Haas,19,17,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,sargeant,Logan Sargeant,williams,Williams,17,18,0,Finished
+2024,12,British Grand Prix,2024-07-13,silverstone,ocon,Esteban Ocon,alpine,Alpine,8,19,0,Retired
+2024,12,British Grand Prix,2024-07-13,silverstone,albon,Alex Albon,williams,Williams,11,20,0,Retired
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,piastri,Oscar Piastri,mclaren,McLaren,5,1,25,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,gasly,Pierre Gasly,alpine,Alpine,10,2,18,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,leclerc,Charles Leclerc,ferrari,Ferrari,2,3,15,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,russell,George Russell,mercedes,Mercedes,7,4,12,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,sainz,Carlos Sainz,ferrari,Ferrari,1,5,10,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,stroll,Lance Stroll,aston_martin,Aston Martin,6,6,8,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,albon,Alex Albon,williams,Williams,11,7,6,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,hamilton,Lewis Hamilton,mercedes,Mercedes,9,8,4,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,norris,Lando Norris,mclaren,McLaren,4,9,2,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,10,1,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,alonso,Fernando Alonso,aston_martin,Aston Martin,14,11,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,perez,Sergio Pérez,red_bull,Red Bull Racing,8,12,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,magnussen,Kevin Magnussen,haas,Haas,13,13,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,ricciardo,Daniel Ricciardo,rb,RB,15,14,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,ocon,Esteban Ocon,alpine,Alpine,12,15,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,hulkenberg,Nico Hülkenberg,haas,Haas,16,16,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,sargeant,Logan Sargeant,williams,Williams,19,17,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,bottas,Valtteri Bottas,sauber,Kick Sauber,17,18,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,tsunoda,Yuki Tsunoda,rb,RB,18,19,0,Finished
+2024,13,Hungarian Grand Prix,2024-07-25,hungaroring,zhou,Zhou Guanyu,sauber,Kick Sauber,20,20,0,Retired
+2024,14,Belgian Grand Prix,2024-08-06,spa,piastri,Oscar Piastri,mclaren,McLaren,7,1,25,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,norris,Lando Norris,mclaren,McLaren,3,2,18,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,3,15,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,magnussen,Kevin Magnussen,haas,Haas,4,4,12,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,albon,Alex Albon,williams,Williams,9,5,10,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,sainz,Carlos Sainz,ferrari,Ferrari,2,6,8,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,hamilton,Lewis Hamilton,mercedes,Mercedes,8,7,6,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,leclerc,Charles Leclerc,ferrari,Ferrari,6,8,4,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,ocon,Esteban Ocon,alpine,Alpine,10,9,2,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,ricciardo,Daniel Ricciardo,rb,RB,14,10,1,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,alonso,Fernando Alonso,aston_martin,Aston Martin,11,11,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,sargeant,Logan Sargeant,williams,Williams,18,12,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,bottas,Valtteri Bottas,sauber,Kick Sauber,16,13,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,gasly,Pierre Gasly,alpine,Alpine,15,14,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,zhou,Zhou Guanyu,sauber,Kick Sauber,12,15,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,russell,George Russell,mercedes,Mercedes,19,16,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,hulkenberg,Nico Hülkenberg,haas,Haas,13,17,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,tsunoda,Yuki Tsunoda,rb,RB,20,18,0,Finished
+2024,14,Belgian Grand Prix,2024-08-06,spa,stroll,Lance Stroll,aston_martin,Aston Martin,5,19,0,Retired
+2024,14,Belgian Grand Prix,2024-08-06,spa,perez,Sergio Pérez,red_bull,Red Bull Racing,17,20,0,Retired
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,norris,Lando Norris,mclaren,McLaren,1,1,25,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,hamilton,Lewis Hamilton,mercedes,Mercedes,7,2,18,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,leclerc,Charles Leclerc,ferrari,Ferrari,4,3,15,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,4,12,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,alonso,Fernando Alonso,aston_martin,Aston Martin,6,5,10,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,sainz,Carlos Sainz,ferrari,Ferrari,2,6,8,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,piastri,Oscar Piastri,mclaren,McLaren,5,7,6,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,stroll,Lance Stroll,aston_martin,Aston Martin,9,8,4,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,gasly,Pierre Gasly,alpine,Alpine,13,9,2,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,ocon,Esteban Ocon,alpine,Alpine,10,10,1,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,magnussen,Kevin Magnussen,haas,Haas,11,11,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,perez,Sergio Pérez,red_bull,Red Bull Racing,12,12,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,bottas,Valtteri Bottas,sauber,Kick Sauber,15,13,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,zhou,Zhou Guanyu,sauber,Kick Sauber,18,14,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,ricciardo,Daniel Ricciardo,rb,RB,17,15,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,albon,Alex Albon,williams,Williams,16,16,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,hulkenberg,Nico Hülkenberg,haas,Haas,14,17,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,sargeant,Logan Sargeant,williams,Williams,20,18,0,Finished
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,russell,George Russell,mercedes,Mercedes,8,19,0,Retired
+2024,15,Dutch Grand Prix,2024-08-18,zandvoort,tsunoda,Yuki Tsunoda,rb,RB,19,20,0,Retired
+2024,16,Italian Grand Prix,2024-08-30,monza,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,3,1,25,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,leclerc,Charles Leclerc,ferrari,Ferrari,1,2,18,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,norris,Lando Norris,mclaren,McLaren,2,3,15,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,perez,Sergio Pérez,red_bull,Red Bull Racing,5,4,12,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,hamilton,Lewis Hamilton,mercedes,Mercedes,4,5,10,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,hulkenberg,Nico Hülkenberg,haas,Haas,9,6,8,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,sainz,Carlos Sainz,ferrari,Ferrari,8,7,6,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,alonso,Fernando Alonso,aston_martin,Aston Martin,14,8,4,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,piastri,Oscar Piastri,mclaren,McLaren,6,9,2,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,magnussen,Kevin Magnussen,haas,Haas,12,10,1,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,ocon,Esteban Ocon,alpine,Alpine,13,11,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,gasly,Pierre Gasly,alpine,Alpine,7,12,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,tsunoda,Yuki Tsunoda,rb,RB,19,13,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,sargeant,Logan Sargeant,williams,Williams,15,14,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,bottas,Valtteri Bottas,sauber,Kick Sauber,18,15,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,stroll,Lance Stroll,aston_martin,Aston Martin,10,16,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,albon,Alex Albon,williams,Williams,16,17,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,ricciardo,Daniel Ricciardo,rb,RB,17,18,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,zhou,Zhou Guanyu,sauber,Kick Sauber,20,19,0,Finished
+2024,16,Italian Grand Prix,2024-08-30,monza,russell,George Russell,mercedes,Mercedes,11,20,0,Retired
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,hamilton,Lewis Hamilton,mercedes,Mercedes,7,1,25,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,norris,Lando Norris,mclaren,McLaren,3,2,18,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,leclerc,Charles Leclerc,ferrari,Ferrari,1,3,15,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,piastri,Oscar Piastri,mclaren,McLaren,2,4,12,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,ricciardo,Daniel Ricciardo,rb,RB,5,5,10,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,sainz,Carlos Sainz,ferrari,Ferrari,11,6,8,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,hulkenberg,Nico Hülkenberg,haas,Haas,4,7,6,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,stroll,Lance Stroll,aston_martin,Aston Martin,10,8,4,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,magnussen,Kevin Magnussen,haas,Haas,12,9,2,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,albon,Alex Albon,williams,Williams,6,10,1,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,perez,Sergio Pérez,red_bull,Red Bull Racing,8,11,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,russell,George Russell,mercedes,Mercedes,17,12,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,tsunoda,Yuki Tsunoda,rb,RB,15,13,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,ocon,Esteban Ocon,alpine,Alpine,13,14,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,bottas,Valtteri Bottas,sauber,Kick Sauber,14,15,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,9,16,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,alonso,Fernando Alonso,aston_martin,Aston Martin,16,17,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,gasly,Pierre Gasly,alpine,Alpine,18,18,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,zhou,Zhou Guanyu,sauber,Kick Sauber,19,19,0,Finished
+2024,17,Azerbaijan Grand Prix,2024-09-11,baku,sargeant,Logan Sargeant,williams,Williams,20,20,0,Retired
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,norris,Lando Norris,mclaren,McLaren,1,1,25,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,leclerc,Charles Leclerc,ferrari,Ferrari,2,2,18,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,sainz,Carlos Sainz,ferrari,Ferrari,3,3,15,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,piastri,Oscar Piastri,mclaren,McLaren,7,4,12,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,gasly,Pierre Gasly,alpine,Alpine,11,5,10,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,russell,George Russell,mercedes,Mercedes,5,6,8,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,perez,Sergio Pérez,red_bull,Red Bull Racing,4,7,6,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,8,8,4,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,stroll,Lance Stroll,aston_martin,Aston Martin,6,9,2,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,alonso,Fernando Alonso,aston_martin,Aston Martin,9,10,1,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,ocon,Esteban Ocon,alpine,Alpine,13,11,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,tsunoda,Yuki Tsunoda,rb,RB,17,12,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,hulkenberg,Nico Hülkenberg,haas,Haas,14,13,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,hamilton,Lewis Hamilton,mercedes,Mercedes,10,14,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,ricciardo,Daniel Ricciardo,rb,RB,12,15,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,albon,Alex Albon,williams,Williams,19,16,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,bottas,Valtteri Bottas,sauber,Kick Sauber,18,17,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,zhou,Zhou Guanyu,sauber,Kick Sauber,15,18,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,sargeant,Logan Sargeant,williams,Williams,16,19,0,Finished
+2024,18,Singapore Grand Prix,2024-09-23,marina_bay,magnussen,Kevin Magnussen,haas,Haas,20,20,0,Retired
+2024,19,United States Grand Prix,2024-10-05,americas,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,2,1,25,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,piastri,Oscar Piastri,mclaren,McLaren,6,2,18,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,leclerc,Charles Leclerc,ferrari,Ferrari,3,3,15,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,hamilton,Lewis Hamilton,mercedes,Mercedes,1,4,12,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,norris,Lando Norris,mclaren,McLaren,7,5,10,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,ricciardo,Daniel Ricciardo,rb,RB,5,6,8,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,russell,George Russell,mercedes,Mercedes,4,7,6,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,perez,Sergio Pérez,red_bull,Red Bull Racing,10,8,4,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,sainz,Carlos Sainz,ferrari,Ferrari,13,9,2,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,albon,Alex Albon,williams,Williams,8,10,1,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,alonso,Fernando Alonso,aston_martin,Aston Martin,18,11,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,bottas,Valtteri Bottas,sauber,Kick Sauber,14,12,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,tsunoda,Yuki Tsunoda,rb,RB,15,13,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,ocon,Esteban Ocon,alpine,Alpine,11,14,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,magnussen,Kevin Magnussen,haas,Haas,9,15,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,sargeant,Logan Sargeant,williams,Williams,20,16,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,hulkenberg,Nico Hülkenberg,haas,Haas,17,17,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,zhou,Zhou Guanyu,sauber,Kick Sauber,19,18,0,Finished
+2024,19,United States Grand Prix,2024-10-05,americas,gasly,Pierre Gasly,alpine,Alpine,12,19,0,Retired
+2024,19,United States Grand Prix,2024-10-05,americas,stroll,Lance Stroll,aston_martin,Aston Martin,16,20,0,Retired
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,norris,Lando Norris,mclaren,McLaren,2,1,25,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,alonso,Fernando Alonso,aston_martin,Aston Martin,4,2,18,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,russell,George Russell,mercedes,Mercedes,6,3,15,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,4,12,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,sainz,Carlos Sainz,ferrari,Ferrari,3,5,10,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,piastri,Oscar Piastri,mclaren,McLaren,9,6,8,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,hulkenberg,Nico Hülkenberg,haas,Haas,7,7,6,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,perez,Sergio Pérez,red_bull,Red Bull Racing,5,8,4,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,hamilton,Lewis Hamilton,mercedes,Mercedes,15,9,2,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,gasly,Pierre Gasly,alpine,Alpine,10,10,1,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,tsunoda,Yuki Tsunoda,rb,RB,13,11,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,stroll,Lance Stroll,aston_martin,Aston Martin,16,12,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,bottas,Valtteri Bottas,sauber,Kick Sauber,12,13,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,magnussen,Kevin Magnussen,haas,Haas,17,14,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,ricciardo,Daniel Ricciardo,rb,RB,11,15,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,zhou,Zhou Guanyu,sauber,Kick Sauber,19,16,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,ocon,Esteban Ocon,alpine,Alpine,14,17,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,albon,Alex Albon,williams,Williams,20,18,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,sargeant,Logan Sargeant,williams,Williams,18,19,0,Finished
+2024,20,Mexico City Grand Prix,2024-10-17,rodriguez,leclerc,Charles Leclerc,ferrari,Ferrari,8,20,0,Retired
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,1,1,25,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,perez,Sergio Pérez,red_bull,Red Bull Racing,5,2,18,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,norris,Lando Norris,mclaren,McLaren,3,3,15,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,leclerc,Charles Leclerc,ferrari,Ferrari,8,4,12,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,piastri,Oscar Piastri,mclaren,McLaren,2,5,10,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,hamilton,Lewis Hamilton,mercedes,Mercedes,4,6,8,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,russell,George Russell,mercedes,Mercedes,6,7,6,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,sainz,Carlos Sainz,ferrari,Ferrari,12,8,4,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,alonso,Fernando Alonso,aston_martin,Aston Martin,7,9,2,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,stroll,Lance Stroll,aston_martin,Aston Martin,11,10,1,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,magnussen,Kevin Magnussen,haas,Haas,14,11,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,gasly,Pierre Gasly,alpine,Alpine,10,12,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,ricciardo,Daniel Ricciardo,rb,RB,13,13,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,sargeant,Logan Sargeant,williams,Williams,18,14,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,ocon,Esteban Ocon,alpine,Alpine,19,15,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,albon,Alex Albon,williams,Williams,16,16,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,bottas,Valtteri Bottas,sauber,Kick Sauber,17,17,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,tsunoda,Yuki Tsunoda,rb,RB,9,18,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,zhou,Zhou Guanyu,sauber,Kick Sauber,20,19,0,Finished
+2024,21,São Paulo Grand Prix,2024-10-29,interlagos,hulkenberg,Nico Hülkenberg,haas,Haas,15,20,0,Retired
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,hamilton,Lewis Hamilton,mercedes,Mercedes,1,1,25,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,ricciardo,Daniel Ricciardo,rb,RB,2,2,18,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,norris,Lando Norris,mclaren,McLaren,3,3,15,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,russell,George Russell,mercedes,Mercedes,6,4,12,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,max_verstappen,Max Verstappen,red_bull,Red Bull Racing,5,5,10,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,leclerc,Charles Leclerc,ferrari,Ferrari,4,6,8,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,tsunoda,Yuki Tsunoda,rb,RB,7,7,6,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,piastri,Oscar Piastri,mclaren,McLaren,11,8,4,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,perez,Sergio Pérez,red_bull,Red Bull Racing,9,9,2,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,hulkenberg,Nico Hülkenberg,haas,Haas,16,10,1,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,stroll,Lance Stroll,aston_martin,Aston Martin,13,11,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,alonso,Fernando Alonso,aston_martin,Aston Martin,8,12,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,gasly,Pierre Gasly,alpine,Alpine,14,13,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,magnussen,Kevin Magnussen,haas,Haas,12,14,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,bottas,Valtteri Bottas,sauber,Kick Sauber,15,15,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,ocon,Esteban Ocon,alpine,Alpine,17,16,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,sargeant,Logan Sargeant,williams,Williams,18,17,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,zhou,Zhou Guanyu,sauber,Kick Sauber,20,18,0,Finished
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,sainz,Carlos Sainz,ferrari,Ferrari,10,19,0,Retired
+2024,22,Abu Dhabi Grand Prix,2024-11-10,yas_marina,albon,Alex Albon,williams,Williams,19,20,0,Retired

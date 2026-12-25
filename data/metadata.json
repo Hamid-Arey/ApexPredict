@@ -1,0 +1,11 @@
+{
+  "kind": "demo",
+  "source": "Generated demonstration data (seed 42)",
+  "description": "Synthetic outcomes, dates, and entries. Driver and circuit names are illustrative; this is not F1 history.",
+  "seasons": [
+    2022,
+    2023,
+    2024
+  ],
+  "generator_seed": 42
+}
